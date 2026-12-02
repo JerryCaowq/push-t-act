@@ -1,0 +1,15 @@
+{
+  "model": "ACT 764 demonstrations before stop100 retraining",
+  "training_episodes": 764,
+  "validation_episodes": 50,
+  "best_epoch": 73,
+  "best_validation_l1": 0.35453286835005426,
+  "encoding": "sincos_joint6",
+  "checkpoint_sha256": "abfe6c4bf37d7f8f21ffd83cb3ee7e73f6b4cd263979cb8bee881e190777a666",
+  "checkpoint_bytes": 77207985,
+  "checkpoint_local_path": "results/act_full_restart250/checkpoint/best.pt",
+  "upstream_repository": "https://github.com/Lena-overlap/push_t_expert_planner",
+  "upstream_branch": "feature/unified-letter-expert",
+  "upstream_commit": "1968ee04bb752ecd1953393a009627ee76ecd6fd",
+  "source_snapshot": "Local implementation used by the pre-stop model, with evaluation and packaging additions"
+}
