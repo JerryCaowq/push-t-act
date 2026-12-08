@@ -1,0 +1,8 @@
+{
+  "seed": 82120000,
+  "success": true,
+  "steps": 724,
+  "final_iou": 0.884942323672218,
+  "exact_recorded_result_reproduced": true,
+  "environment": "Original recorded virtual environment; package source and copied weight used"
+}

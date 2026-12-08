@@ -1,0 +1,8252 @@
+[
+  {
+    "job": {
+      "seed": 81000000,
+      "episode_id": 81000000,
+      "theta": -3.015928947446201,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000001,
+      "episode_id": 81000001,
+      "theta": -3.015928947446201,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000002,
+      "episode_id": 81000002,
+      "theta": -3.015928947446201,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000003,
+      "episode_id": 81000003,
+      "theta": -3.015928947446201,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000004,
+      "episode_id": 81000004,
+      "theta": -3.015928947446201,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000005,
+      "episode_id": 81000005,
+      "theta": -3.015928947446201,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000006,
+      "episode_id": 81000006,
+      "theta": -3.015928947446201,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000007,
+      "episode_id": 81000007,
+      "theta": -3.015928947446201,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000008,
+      "episode_id": 81000008,
+      "theta": -3.015928947446201,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000009,
+      "episode_id": 81000009,
+      "theta": -3.015928947446201,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000010,
+      "episode_id": 81000010,
+      "theta": -3.015928947446201,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000011,
+      "episode_id": 81000011,
+      "theta": -3.015928947446201,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000012,
+      "episode_id": 81000012,
+      "theta": -3.015928947446201,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000013,
+      "episode_id": 81000013,
+      "theta": -3.015928947446201,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000014,
+      "episode_id": 81000014,
+      "theta": -3.015928947446201,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000015,
+      "episode_id": 81000015,
+      "theta": -3.015928947446201,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000016,
+      "episode_id": 81000016,
+      "theta": -3.015928947446201,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000017,
+      "episode_id": 81000017,
+      "theta": -3.015928947446201,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000018,
+      "episode_id": 81000018,
+      "theta": -3.015928947446201,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000019,
+      "episode_id": 81000019,
+      "theta": -3.015928947446201,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000020,
+      "episode_id": 81000020,
+      "theta": -2.764601535159018,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000021,
+      "episode_id": 81000021,
+      "theta": -2.764601535159018,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000022,
+      "episode_id": 81000022,
+      "theta": -2.764601535159018,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000023,
+      "episode_id": 81000023,
+      "theta": -2.764601535159018,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000024,
+      "episode_id": 81000024,
+      "theta": -2.764601535159018,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000025,
+      "episode_id": 81000025,
+      "theta": -2.764601535159018,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000026,
+      "episode_id": 81000026,
+      "theta": -2.764601535159018,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000027,
+      "episode_id": 81000027,
+      "theta": -2.764601535159018,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000028,
+      "episode_id": 81000028,
+      "theta": -2.764601535159018,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000029,
+      "episode_id": 81000029,
+      "theta": -2.764601535159018,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000030,
+      "episode_id": 81000030,
+      "theta": -2.764601535159018,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000031,
+      "episode_id": 81000031,
+      "theta": -2.764601535159018,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000032,
+      "episode_id": 81000032,
+      "theta": -2.764601535159018,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000033,
+      "episode_id": 81000033,
+      "theta": -2.764601535159018,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000034,
+      "episode_id": 81000034,
+      "theta": -2.764601535159018,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000035,
+      "episode_id": 81000035,
+      "theta": -2.764601535159018,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000036,
+      "episode_id": 81000036,
+      "theta": -2.764601535159018,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000037,
+      "episode_id": 81000037,
+      "theta": -2.764601535159018,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000038,
+      "episode_id": 81000038,
+      "theta": -2.764601535159018,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000039,
+      "episode_id": 81000039,
+      "theta": -2.764601535159018,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000040,
+      "episode_id": 81000040,
+      "theta": -2.5132741228718345,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000041,
+      "episode_id": 81000041,
+      "theta": -2.5132741228718345,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000042,
+      "episode_id": 81000042,
+      "theta": -2.5132741228718345,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000043,
+      "episode_id": 81000043,
+      "theta": -2.5132741228718345,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000044,
+      "episode_id": 81000044,
+      "theta": -2.5132741228718345,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000045,
+      "episode_id": 81000045,
+      "theta": -2.5132741228718345,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000046,
+      "episode_id": 81000046,
+      "theta": -2.5132741228718345,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000047,
+      "episode_id": 81000047,
+      "theta": -2.5132741228718345,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000048,
+      "episode_id": 81000048,
+      "theta": -2.5132741228718345,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000049,
+      "episode_id": 81000049,
+      "theta": -2.5132741228718345,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000050,
+      "episode_id": 81000050,
+      "theta": -2.5132741228718345,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000051,
+      "episode_id": 81000051,
+      "theta": -2.5132741228718345,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000052,
+      "episode_id": 81000052,
+      "theta": -2.5132741228718345,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000053,
+      "episode_id": 81000053,
+      "theta": -2.5132741228718345,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000054,
+      "episode_id": 81000054,
+      "theta": -2.5132741228718345,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000055,
+      "episode_id": 81000055,
+      "theta": -2.5132741228718345,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000056,
+      "episode_id": 81000056,
+      "theta": -2.5132741228718345,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000057,
+      "episode_id": 81000057,
+      "theta": -2.5132741228718345,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000058,
+      "episode_id": 81000058,
+      "theta": -2.5132741228718345,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000059,
+      "episode_id": 81000059,
+      "theta": -2.5132741228718345,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000060,
+      "episode_id": 81000060,
+      "theta": -2.261946710584651,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000061,
+      "episode_id": 81000061,
+      "theta": -2.261946710584651,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000062,
+      "episode_id": 81000062,
+      "theta": -2.261946710584651,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000063,
+      "episode_id": 81000063,
+      "theta": -2.261946710584651,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000064,
+      "episode_id": 81000064,
+      "theta": -2.261946710584651,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000065,
+      "episode_id": 81000065,
+      "theta": -2.261946710584651,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000066,
+      "episode_id": 81000066,
+      "theta": -2.261946710584651,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000067,
+      "episode_id": 81000067,
+      "theta": -2.261946710584651,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000068,
+      "episode_id": 81000068,
+      "theta": -2.261946710584651,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000069,
+      "episode_id": 81000069,
+      "theta": -2.261946710584651,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000070,
+      "episode_id": 81000070,
+      "theta": -2.261946710584651,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000071,
+      "episode_id": 81000071,
+      "theta": -2.261946710584651,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000072,
+      "episode_id": 81000072,
+      "theta": -2.261946710584651,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000073,
+      "episode_id": 81000073,
+      "theta": -2.261946710584651,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000074,
+      "episode_id": 81000074,
+      "theta": -2.261946710584651,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000075,
+      "episode_id": 81000075,
+      "theta": -2.261946710584651,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000076,
+      "episode_id": 81000076,
+      "theta": -2.261946710584651,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000077,
+      "episode_id": 81000077,
+      "theta": -2.261946710584651,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000078,
+      "episode_id": 81000078,
+      "theta": -2.261946710584651,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000079,
+      "episode_id": 81000079,
+      "theta": -2.261946710584651,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000080,
+      "episode_id": 81000080,
+      "theta": -2.0106192982974678,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000081,
+      "episode_id": 81000081,
+      "theta": -2.0106192982974678,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000082,
+      "episode_id": 81000082,
+      "theta": -2.0106192982974678,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000083,
+      "episode_id": 81000083,
+      "theta": -2.0106192982974678,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000084,
+      "episode_id": 81000084,
+      "theta": -2.0106192982974678,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000085,
+      "episode_id": 81000085,
+      "theta": -2.0106192982974678,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000086,
+      "episode_id": 81000086,
+      "theta": -2.0106192982974678,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000087,
+      "episode_id": 81000087,
+      "theta": -2.0106192982974678,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000088,
+      "episode_id": 81000088,
+      "theta": -2.0106192982974678,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000089,
+      "episode_id": 81000089,
+      "theta": -2.0106192982974678,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000090,
+      "episode_id": 81000090,
+      "theta": -2.0106192982974678,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000091,
+      "episode_id": 81000091,
+      "theta": -2.0106192982974678,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000092,
+      "episode_id": 81000092,
+      "theta": -2.0106192982974678,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000093,
+      "episode_id": 81000093,
+      "theta": -2.0106192982974678,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000094,
+      "episode_id": 81000094,
+      "theta": -2.0106192982974678,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000095,
+      "episode_id": 81000095,
+      "theta": -2.0106192982974678,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000096,
+      "episode_id": 81000096,
+      "theta": -2.0106192982974678,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000097,
+      "episode_id": 81000097,
+      "theta": -2.0106192982974678,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000098,
+      "episode_id": 81000098,
+      "theta": -2.0106192982974678,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000099,
+      "episode_id": 81000099,
+      "theta": -2.0106192982974678,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000100,
+      "episode_id": 81000100,
+      "theta": -1.7592918860102842,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000101,
+      "episode_id": 81000101,
+      "theta": -1.7592918860102842,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000102,
+      "episode_id": 81000102,
+      "theta": -1.7592918860102842,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000103,
+      "episode_id": 81000103,
+      "theta": -1.7592918860102842,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000104,
+      "episode_id": 81000104,
+      "theta": -1.7592918860102842,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000105,
+      "episode_id": 81000105,
+      "theta": -1.7592918860102842,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000106,
+      "episode_id": 81000106,
+      "theta": -1.7592918860102842,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000107,
+      "episode_id": 81000107,
+      "theta": -1.7592918860102842,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000108,
+      "episode_id": 81000108,
+      "theta": -1.7592918860102842,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000109,
+      "episode_id": 81000109,
+      "theta": -1.7592918860102842,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000110,
+      "episode_id": 81000110,
+      "theta": -1.7592918860102842,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000111,
+      "episode_id": 81000111,
+      "theta": -1.7592918860102842,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000112,
+      "episode_id": 81000112,
+      "theta": -1.7592918860102842,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000113,
+      "episode_id": 81000113,
+      "theta": -1.7592918860102842,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000114,
+      "episode_id": 81000114,
+      "theta": -1.7592918860102842,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000115,
+      "episode_id": 81000115,
+      "theta": -1.7592918860102842,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000116,
+      "episode_id": 81000116,
+      "theta": -1.7592918860102842,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000117,
+      "episode_id": 81000117,
+      "theta": -1.7592918860102842,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000118,
+      "episode_id": 81000118,
+      "theta": -1.7592918860102842,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000119,
+      "episode_id": 81000119,
+      "theta": -1.7592918860102842,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000120,
+      "episode_id": 81000120,
+      "theta": -1.5079644737231006,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000121,
+      "episode_id": 81000121,
+      "theta": -1.5079644737231006,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000122,
+      "episode_id": 81000122,
+      "theta": -1.5079644737231006,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000123,
+      "episode_id": 81000123,
+      "theta": -1.5079644737231006,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000124,
+      "episode_id": 81000124,
+      "theta": -1.5079644737231006,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000125,
+      "episode_id": 81000125,
+      "theta": -1.5079644737231006,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000126,
+      "episode_id": 81000126,
+      "theta": -1.5079644737231006,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000127,
+      "episode_id": 81000127,
+      "theta": -1.5079644737231006,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000128,
+      "episode_id": 81000128,
+      "theta": -1.5079644737231006,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000129,
+      "episode_id": 81000129,
+      "theta": -1.5079644737231006,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000130,
+      "episode_id": 81000130,
+      "theta": -1.5079644737231006,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000131,
+      "episode_id": 81000131,
+      "theta": -1.5079644737231006,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000132,
+      "episode_id": 81000132,
+      "theta": -1.5079644737231006,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000133,
+      "episode_id": 81000133,
+      "theta": -1.5079644737231006,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000134,
+      "episode_id": 81000134,
+      "theta": -1.5079644737231006,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000135,
+      "episode_id": 81000135,
+      "theta": -1.5079644737231006,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000136,
+      "episode_id": 81000136,
+      "theta": -1.5079644737231006,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000137,
+      "episode_id": 81000137,
+      "theta": -1.5079644737231006,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000138,
+      "episode_id": 81000138,
+      "theta": -1.5079644737231006,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000139,
+      "episode_id": 81000139,
+      "theta": -1.5079644737231006,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000140,
+      "episode_id": 81000140,
+      "theta": -1.2566370614359175,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000141,
+      "episode_id": 81000141,
+      "theta": -1.2566370614359175,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000142,
+      "episode_id": 81000142,
+      "theta": -1.2566370614359175,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000143,
+      "episode_id": 81000143,
+      "theta": -1.2566370614359175,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000144,
+      "episode_id": 81000144,
+      "theta": -1.2566370614359175,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000145,
+      "episode_id": 81000145,
+      "theta": -1.2566370614359175,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000146,
+      "episode_id": 81000146,
+      "theta": -1.2566370614359175,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000147,
+      "episode_id": 81000147,
+      "theta": -1.2566370614359175,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000148,
+      "episode_id": 81000148,
+      "theta": -1.2566370614359175,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000149,
+      "episode_id": 81000149,
+      "theta": -1.2566370614359175,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000150,
+      "episode_id": 81000150,
+      "theta": -1.2566370614359175,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000151,
+      "episode_id": 81000151,
+      "theta": -1.2566370614359175,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000152,
+      "episode_id": 81000152,
+      "theta": -1.2566370614359175,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000153,
+      "episode_id": 81000153,
+      "theta": -1.2566370614359175,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000154,
+      "episode_id": 81000154,
+      "theta": -1.2566370614359175,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000155,
+      "episode_id": 81000155,
+      "theta": -1.2566370614359175,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000156,
+      "episode_id": 81000156,
+      "theta": -1.2566370614359175,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000157,
+      "episode_id": 81000157,
+      "theta": -1.2566370614359175,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000158,
+      "episode_id": 81000158,
+      "theta": -1.2566370614359175,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000159,
+      "episode_id": 81000159,
+      "theta": -1.2566370614359175,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000160,
+      "episode_id": 81000160,
+      "theta": -1.0053096491487334,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000161,
+      "episode_id": 81000161,
+      "theta": -1.0053096491487334,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000162,
+      "episode_id": 81000162,
+      "theta": -1.0053096491487334,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000163,
+      "episode_id": 81000163,
+      "theta": -1.0053096491487334,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000164,
+      "episode_id": 81000164,
+      "theta": -1.0053096491487334,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000165,
+      "episode_id": 81000165,
+      "theta": -1.0053096491487334,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000166,
+      "episode_id": 81000166,
+      "theta": -1.0053096491487334,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000167,
+      "episode_id": 81000167,
+      "theta": -1.0053096491487334,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000168,
+      "episode_id": 81000168,
+      "theta": -1.0053096491487334,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000169,
+      "episode_id": 81000169,
+      "theta": -1.0053096491487334,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000170,
+      "episode_id": 81000170,
+      "theta": -1.0053096491487334,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000171,
+      "episode_id": 81000171,
+      "theta": -1.0053096491487334,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000172,
+      "episode_id": 81000172,
+      "theta": -1.0053096491487334,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000173,
+      "episode_id": 81000173,
+      "theta": -1.0053096491487334,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000174,
+      "episode_id": 81000174,
+      "theta": -1.0053096491487334,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000175,
+      "episode_id": 81000175,
+      "theta": -1.0053096491487334,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000176,
+      "episode_id": 81000176,
+      "theta": -1.0053096491487334,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000177,
+      "episode_id": 81000177,
+      "theta": -1.0053096491487334,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000178,
+      "episode_id": 81000178,
+      "theta": -1.0053096491487334,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000179,
+      "episode_id": 81000179,
+      "theta": -1.0053096491487334,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000180,
+      "episode_id": 81000180,
+      "theta": -0.7539822368615505,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000181,
+      "episode_id": 81000181,
+      "theta": -0.7539822368615505,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000182,
+      "episode_id": 81000182,
+      "theta": -0.7539822368615505,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000183,
+      "episode_id": 81000183,
+      "theta": -0.7539822368615505,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000184,
+      "episode_id": 81000184,
+      "theta": -0.7539822368615505,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000185,
+      "episode_id": 81000185,
+      "theta": -0.7539822368615505,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000186,
+      "episode_id": 81000186,
+      "theta": -0.7539822368615505,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000187,
+      "episode_id": 81000187,
+      "theta": -0.7539822368615505,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000188,
+      "episode_id": 81000188,
+      "theta": -0.7539822368615505,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000189,
+      "episode_id": 81000189,
+      "theta": -0.7539822368615505,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000190,
+      "episode_id": 81000190,
+      "theta": -0.7539822368615505,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000191,
+      "episode_id": 81000191,
+      "theta": -0.7539822368615505,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000192,
+      "episode_id": 81000192,
+      "theta": -0.7539822368615505,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000193,
+      "episode_id": 81000193,
+      "theta": -0.7539822368615505,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000194,
+      "episode_id": 81000194,
+      "theta": -0.7539822368615505,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000195,
+      "episode_id": 81000195,
+      "theta": -0.7539822368615505,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000196,
+      "episode_id": 81000196,
+      "theta": -0.7539822368615505,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000197,
+      "episode_id": 81000197,
+      "theta": -0.7539822368615505,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000198,
+      "episode_id": 81000198,
+      "theta": -0.7539822368615505,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000199,
+      "episode_id": 81000199,
+      "theta": -0.7539822368615505,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000200,
+      "episode_id": 81000200,
+      "theta": -0.5026548245743667,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000201,
+      "episode_id": 81000201,
+      "theta": -0.5026548245743667,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000202,
+      "episode_id": 81000202,
+      "theta": -0.5026548245743667,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000203,
+      "episode_id": 81000203,
+      "theta": -0.5026548245743667,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000204,
+      "episode_id": 81000204,
+      "theta": -0.5026548245743667,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000205,
+      "episode_id": 81000205,
+      "theta": -0.5026548245743667,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000206,
+      "episode_id": 81000206,
+      "theta": -0.5026548245743667,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000207,
+      "episode_id": 81000207,
+      "theta": -0.5026548245743667,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000208,
+      "episode_id": 81000208,
+      "theta": -0.5026548245743667,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000209,
+      "episode_id": 81000209,
+      "theta": -0.5026548245743667,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000210,
+      "episode_id": 81000210,
+      "theta": -0.5026548245743667,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000211,
+      "episode_id": 81000211,
+      "theta": -0.5026548245743667,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000212,
+      "episode_id": 81000212,
+      "theta": -0.5026548245743667,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000213,
+      "episode_id": 81000213,
+      "theta": -0.5026548245743667,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000214,
+      "episode_id": 81000214,
+      "theta": -0.5026548245743667,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000215,
+      "episode_id": 81000215,
+      "theta": -0.5026548245743667,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000216,
+      "episode_id": 81000216,
+      "theta": -0.5026548245743667,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000217,
+      "episode_id": 81000217,
+      "theta": -0.5026548245743667,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000218,
+      "episode_id": 81000218,
+      "theta": -0.5026548245743667,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000219,
+      "episode_id": 81000219,
+      "theta": -0.5026548245743667,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000220,
+      "episode_id": 81000220,
+      "theta": -0.2513274122871838,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000221,
+      "episode_id": 81000221,
+      "theta": -0.2513274122871838,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000222,
+      "episode_id": 81000222,
+      "theta": -0.2513274122871838,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000223,
+      "episode_id": 81000223,
+      "theta": -0.2513274122871838,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000224,
+      "episode_id": 81000224,
+      "theta": -0.2513274122871838,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000225,
+      "episode_id": 81000225,
+      "theta": -0.2513274122871838,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000226,
+      "episode_id": 81000226,
+      "theta": -0.2513274122871838,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000227,
+      "episode_id": 81000227,
+      "theta": -0.2513274122871838,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000228,
+      "episode_id": 81000228,
+      "theta": -0.2513274122871838,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000229,
+      "episode_id": 81000229,
+      "theta": -0.2513274122871838,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000230,
+      "episode_id": 81000230,
+      "theta": -0.2513274122871838,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000231,
+      "episode_id": 81000231,
+      "theta": -0.2513274122871838,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000232,
+      "episode_id": 81000232,
+      "theta": -0.2513274122871838,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000233,
+      "episode_id": 81000233,
+      "theta": -0.2513274122871838,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000234,
+      "episode_id": 81000234,
+      "theta": -0.2513274122871838,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000235,
+      "episode_id": 81000235,
+      "theta": -0.2513274122871838,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000236,
+      "episode_id": 81000236,
+      "theta": -0.2513274122871838,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000237,
+      "episode_id": 81000237,
+      "theta": -0.2513274122871838,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000238,
+      "episode_id": 81000238,
+      "theta": -0.2513274122871838,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000239,
+      "episode_id": 81000239,
+      "theta": -0.2513274122871838,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000240,
+      "episode_id": 81000240,
+      "theta": 0.0,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000241,
+      "episode_id": 81000241,
+      "theta": 0.0,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000242,
+      "episode_id": 81000242,
+      "theta": 0.0,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000243,
+      "episode_id": 81000243,
+      "theta": 0.0,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000244,
+      "episode_id": 81000244,
+      "theta": 0.0,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000245,
+      "episode_id": 81000245,
+      "theta": 0.0,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000246,
+      "episode_id": 81000246,
+      "theta": 0.0,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000247,
+      "episode_id": 81000247,
+      "theta": 0.0,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000248,
+      "episode_id": 81000248,
+      "theta": 0.0,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000249,
+      "episode_id": 81000249,
+      "theta": 0.0,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000250,
+      "episode_id": 81000250,
+      "theta": 0.0,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000251,
+      "episode_id": 81000251,
+      "theta": 0.0,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000252,
+      "episode_id": 81000252,
+      "theta": 0.0,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000253,
+      "episode_id": 81000253,
+      "theta": 0.0,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000254,
+      "episode_id": 81000254,
+      "theta": 0.0,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000255,
+      "episode_id": 81000255,
+      "theta": 0.0,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000256,
+      "episode_id": 81000256,
+      "theta": 0.0,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000257,
+      "episode_id": 81000257,
+      "theta": 0.0,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000258,
+      "episode_id": 81000258,
+      "theta": 0.0,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000259,
+      "episode_id": 81000259,
+      "theta": 0.0,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000260,
+      "episode_id": 81000260,
+      "theta": 0.25132741228718336,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000261,
+      "episode_id": 81000261,
+      "theta": 0.25132741228718336,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000262,
+      "episode_id": 81000262,
+      "theta": 0.25132741228718336,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000263,
+      "episode_id": 81000263,
+      "theta": 0.25132741228718336,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000264,
+      "episode_id": 81000264,
+      "theta": 0.25132741228718336,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000265,
+      "episode_id": 81000265,
+      "theta": 0.25132741228718336,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000266,
+      "episode_id": 81000266,
+      "theta": 0.25132741228718336,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000267,
+      "episode_id": 81000267,
+      "theta": 0.25132741228718336,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000268,
+      "episode_id": 81000268,
+      "theta": 0.25132741228718336,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000269,
+      "episode_id": 81000269,
+      "theta": 0.25132741228718336,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000270,
+      "episode_id": 81000270,
+      "theta": 0.25132741228718336,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000271,
+      "episode_id": 81000271,
+      "theta": 0.25132741228718336,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000272,
+      "episode_id": 81000272,
+      "theta": 0.25132741228718336,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000273,
+      "episode_id": 81000273,
+      "theta": 0.25132741228718336,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000274,
+      "episode_id": 81000274,
+      "theta": 0.25132741228718336,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000275,
+      "episode_id": 81000275,
+      "theta": 0.25132741228718336,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000276,
+      "episode_id": 81000276,
+      "theta": 0.25132741228718336,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000277,
+      "episode_id": 81000277,
+      "theta": 0.25132741228718336,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000278,
+      "episode_id": 81000278,
+      "theta": 0.25132741228718336,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000279,
+      "episode_id": 81000279,
+      "theta": 0.25132741228718336,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000280,
+      "episode_id": 81000280,
+      "theta": 0.5026548245743672,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000281,
+      "episode_id": 81000281,
+      "theta": 0.5026548245743672,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000282,
+      "episode_id": 81000282,
+      "theta": 0.5026548245743672,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000283,
+      "episode_id": 81000283,
+      "theta": 0.5026548245743672,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000284,
+      "episode_id": 81000284,
+      "theta": 0.5026548245743672,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000285,
+      "episode_id": 81000285,
+      "theta": 0.5026548245743672,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000286,
+      "episode_id": 81000286,
+      "theta": 0.5026548245743672,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000287,
+      "episode_id": 81000287,
+      "theta": 0.5026548245743672,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000288,
+      "episode_id": 81000288,
+      "theta": 0.5026548245743672,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000289,
+      "episode_id": 81000289,
+      "theta": 0.5026548245743672,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000290,
+      "episode_id": 81000290,
+      "theta": 0.5026548245743672,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000291,
+      "episode_id": 81000291,
+      "theta": 0.5026548245743672,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000292,
+      "episode_id": 81000292,
+      "theta": 0.5026548245743672,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000293,
+      "episode_id": 81000293,
+      "theta": 0.5026548245743672,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000294,
+      "episode_id": 81000294,
+      "theta": 0.5026548245743672,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000295,
+      "episode_id": 81000295,
+      "theta": 0.5026548245743672,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000296,
+      "episode_id": 81000296,
+      "theta": 0.5026548245743672,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000297,
+      "episode_id": 81000297,
+      "theta": 0.5026548245743672,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000298,
+      "episode_id": 81000298,
+      "theta": 0.5026548245743672,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000299,
+      "episode_id": 81000299,
+      "theta": 0.5026548245743672,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000300,
+      "episode_id": 81000300,
+      "theta": 0.7539822368615501,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000301,
+      "episode_id": 81000301,
+      "theta": 0.7539822368615501,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000302,
+      "episode_id": 81000302,
+      "theta": 0.7539822368615501,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000303,
+      "episode_id": 81000303,
+      "theta": 0.7539822368615501,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000304,
+      "episode_id": 81000304,
+      "theta": 0.7539822368615501,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000305,
+      "episode_id": 81000305,
+      "theta": 0.7539822368615501,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000306,
+      "episode_id": 81000306,
+      "theta": 0.7539822368615501,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000307,
+      "episode_id": 81000307,
+      "theta": 0.7539822368615501,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000308,
+      "episode_id": 81000308,
+      "theta": 0.7539822368615501,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000309,
+      "episode_id": 81000309,
+      "theta": 0.7539822368615501,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000310,
+      "episode_id": 81000310,
+      "theta": 0.7539822368615501,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000311,
+      "episode_id": 81000311,
+      "theta": 0.7539822368615501,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000312,
+      "episode_id": 81000312,
+      "theta": 0.7539822368615501,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000313,
+      "episode_id": 81000313,
+      "theta": 0.7539822368615501,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000314,
+      "episode_id": 81000314,
+      "theta": 0.7539822368615501,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000315,
+      "episode_id": 81000315,
+      "theta": 0.7539822368615501,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000316,
+      "episode_id": 81000316,
+      "theta": 0.7539822368615501,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000317,
+      "episode_id": 81000317,
+      "theta": 0.7539822368615501,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000318,
+      "episode_id": 81000318,
+      "theta": 0.7539822368615501,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000319,
+      "episode_id": 81000319,
+      "theta": 0.7539822368615501,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000320,
+      "episode_id": 81000320,
+      "theta": 1.0053096491487343,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000321,
+      "episode_id": 81000321,
+      "theta": 1.0053096491487343,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000322,
+      "episode_id": 81000322,
+      "theta": 1.0053096491487343,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000323,
+      "episode_id": 81000323,
+      "theta": 1.0053096491487343,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000324,
+      "episode_id": 81000324,
+      "theta": 1.0053096491487343,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000325,
+      "episode_id": 81000325,
+      "theta": 1.0053096491487343,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000326,
+      "episode_id": 81000326,
+      "theta": 1.0053096491487343,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000327,
+      "episode_id": 81000327,
+      "theta": 1.0053096491487343,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000328,
+      "episode_id": 81000328,
+      "theta": 1.0053096491487343,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000329,
+      "episode_id": 81000329,
+      "theta": 1.0053096491487343,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000330,
+      "episode_id": 81000330,
+      "theta": 1.0053096491487343,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000331,
+      "episode_id": 81000331,
+      "theta": 1.0053096491487343,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000332,
+      "episode_id": 81000332,
+      "theta": 1.0053096491487343,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000333,
+      "episode_id": 81000333,
+      "theta": 1.0053096491487343,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000334,
+      "episode_id": 81000334,
+      "theta": 1.0053096491487343,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000335,
+      "episode_id": 81000335,
+      "theta": 1.0053096491487343,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000336,
+      "episode_id": 81000336,
+      "theta": 1.0053096491487343,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000337,
+      "episode_id": 81000337,
+      "theta": 1.0053096491487343,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000338,
+      "episode_id": 81000338,
+      "theta": 1.0053096491487343,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000339,
+      "episode_id": 81000339,
+      "theta": 1.0053096491487343,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000340,
+      "episode_id": 81000340,
+      "theta": 1.2566370614359172,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000341,
+      "episode_id": 81000341,
+      "theta": 1.2566370614359172,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000342,
+      "episode_id": 81000342,
+      "theta": 1.2566370614359172,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000343,
+      "episode_id": 81000343,
+      "theta": 1.2566370614359172,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000344,
+      "episode_id": 81000344,
+      "theta": 1.2566370614359172,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000345,
+      "episode_id": 81000345,
+      "theta": 1.2566370614359172,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000346,
+      "episode_id": 81000346,
+      "theta": 1.2566370614359172,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000347,
+      "episode_id": 81000347,
+      "theta": 1.2566370614359172,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000348,
+      "episode_id": 81000348,
+      "theta": 1.2566370614359172,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000349,
+      "episode_id": 81000349,
+      "theta": 1.2566370614359172,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000350,
+      "episode_id": 81000350,
+      "theta": 1.2566370614359172,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000351,
+      "episode_id": 81000351,
+      "theta": 1.2566370614359172,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000352,
+      "episode_id": 81000352,
+      "theta": 1.2566370614359172,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000353,
+      "episode_id": 81000353,
+      "theta": 1.2566370614359172,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000354,
+      "episode_id": 81000354,
+      "theta": 1.2566370614359172,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000355,
+      "episode_id": 81000355,
+      "theta": 1.2566370614359172,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000356,
+      "episode_id": 81000356,
+      "theta": 1.2566370614359172,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000357,
+      "episode_id": 81000357,
+      "theta": 1.2566370614359172,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000358,
+      "episode_id": 81000358,
+      "theta": 1.2566370614359172,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000359,
+      "episode_id": 81000359,
+      "theta": 1.2566370614359172,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000360,
+      "episode_id": 81000360,
+      "theta": 1.507964473723101,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000361,
+      "episode_id": 81000361,
+      "theta": 1.507964473723101,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000362,
+      "episode_id": 81000362,
+      "theta": 1.507964473723101,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000363,
+      "episode_id": 81000363,
+      "theta": 1.507964473723101,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000364,
+      "episode_id": 81000364,
+      "theta": 1.507964473723101,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000365,
+      "episode_id": 81000365,
+      "theta": 1.507964473723101,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000366,
+      "episode_id": 81000366,
+      "theta": 1.507964473723101,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000367,
+      "episode_id": 81000367,
+      "theta": 1.507964473723101,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000368,
+      "episode_id": 81000368,
+      "theta": 1.507964473723101,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000369,
+      "episode_id": 81000369,
+      "theta": 1.507964473723101,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000370,
+      "episode_id": 81000370,
+      "theta": 1.507964473723101,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000371,
+      "episode_id": 81000371,
+      "theta": 1.507964473723101,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000372,
+      "episode_id": 81000372,
+      "theta": 1.507964473723101,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000373,
+      "episode_id": 81000373,
+      "theta": 1.507964473723101,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000374,
+      "episode_id": 81000374,
+      "theta": 1.507964473723101,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000375,
+      "episode_id": 81000375,
+      "theta": 1.507964473723101,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000376,
+      "episode_id": 81000376,
+      "theta": 1.507964473723101,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000377,
+      "episode_id": 81000377,
+      "theta": 1.507964473723101,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000378,
+      "episode_id": 81000378,
+      "theta": 1.507964473723101,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000379,
+      "episode_id": 81000379,
+      "theta": 1.507964473723101,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000380,
+      "episode_id": 81000380,
+      "theta": 1.759291886010284,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000381,
+      "episode_id": 81000381,
+      "theta": 1.759291886010284,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000382,
+      "episode_id": 81000382,
+      "theta": 1.759291886010284,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000383,
+      "episode_id": 81000383,
+      "theta": 1.759291886010284,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000384,
+      "episode_id": 81000384,
+      "theta": 1.759291886010284,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000385,
+      "episode_id": 81000385,
+      "theta": 1.759291886010284,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000386,
+      "episode_id": 81000386,
+      "theta": 1.759291886010284,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000387,
+      "episode_id": 81000387,
+      "theta": 1.759291886010284,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000388,
+      "episode_id": 81000388,
+      "theta": 1.759291886010284,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000389,
+      "episode_id": 81000389,
+      "theta": 1.759291886010284,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000390,
+      "episode_id": 81000390,
+      "theta": 1.759291886010284,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000391,
+      "episode_id": 81000391,
+      "theta": 1.759291886010284,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000392,
+      "episode_id": 81000392,
+      "theta": 1.759291886010284,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000393,
+      "episode_id": 81000393,
+      "theta": 1.759291886010284,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000394,
+      "episode_id": 81000394,
+      "theta": 1.759291886010284,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000395,
+      "episode_id": 81000395,
+      "theta": 1.759291886010284,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000396,
+      "episode_id": 81000396,
+      "theta": 1.759291886010284,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000397,
+      "episode_id": 81000397,
+      "theta": 1.759291886010284,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000398,
+      "episode_id": 81000398,
+      "theta": 1.759291886010284,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000399,
+      "episode_id": 81000399,
+      "theta": 1.759291886010284,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000400,
+      "episode_id": 81000400,
+      "theta": 2.010619298297467,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000401,
+      "episode_id": 81000401,
+      "theta": 2.010619298297467,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000402,
+      "episode_id": 81000402,
+      "theta": 2.010619298297467,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000403,
+      "episode_id": 81000403,
+      "theta": 2.010619298297467,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000404,
+      "episode_id": 81000404,
+      "theta": 2.010619298297467,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000405,
+      "episode_id": 81000405,
+      "theta": 2.010619298297467,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000406,
+      "episode_id": 81000406,
+      "theta": 2.010619298297467,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000407,
+      "episode_id": 81000407,
+      "theta": 2.010619298297467,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000408,
+      "episode_id": 81000408,
+      "theta": 2.010619298297467,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000409,
+      "episode_id": 81000409,
+      "theta": 2.010619298297467,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000410,
+      "episode_id": 81000410,
+      "theta": 2.010619298297467,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000411,
+      "episode_id": 81000411,
+      "theta": 2.010619298297467,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000412,
+      "episode_id": 81000412,
+      "theta": 2.010619298297467,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000413,
+      "episode_id": 81000413,
+      "theta": 2.010619298297467,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000414,
+      "episode_id": 81000414,
+      "theta": 2.010619298297467,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000415,
+      "episode_id": 81000415,
+      "theta": 2.010619298297467,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000416,
+      "episode_id": 81000416,
+      "theta": 2.010619298297467,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000417,
+      "episode_id": 81000417,
+      "theta": 2.010619298297467,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000418,
+      "episode_id": 81000418,
+      "theta": 2.010619298297467,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000419,
+      "episode_id": 81000419,
+      "theta": 2.010619298297467,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000420,
+      "episode_id": 81000420,
+      "theta": 2.2619467105846507,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000421,
+      "episode_id": 81000421,
+      "theta": 2.2619467105846507,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000422,
+      "episode_id": 81000422,
+      "theta": 2.2619467105846507,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000423,
+      "episode_id": 81000423,
+      "theta": 2.2619467105846507,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000424,
+      "episode_id": 81000424,
+      "theta": 2.2619467105846507,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000425,
+      "episode_id": 81000425,
+      "theta": 2.2619467105846507,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000426,
+      "episode_id": 81000426,
+      "theta": 2.2619467105846507,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000427,
+      "episode_id": 81000427,
+      "theta": 2.2619467105846507,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000428,
+      "episode_id": 81000428,
+      "theta": 2.2619467105846507,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000429,
+      "episode_id": 81000429,
+      "theta": 2.2619467105846507,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000430,
+      "episode_id": 81000430,
+      "theta": 2.2619467105846507,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000431,
+      "episode_id": 81000431,
+      "theta": 2.2619467105846507,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000432,
+      "episode_id": 81000432,
+      "theta": 2.2619467105846507,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000433,
+      "episode_id": 81000433,
+      "theta": 2.2619467105846507,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000434,
+      "episode_id": 81000434,
+      "theta": 2.2619467105846507,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000435,
+      "episode_id": 81000435,
+      "theta": 2.2619467105846507,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000436,
+      "episode_id": 81000436,
+      "theta": 2.2619467105846507,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000437,
+      "episode_id": 81000437,
+      "theta": 2.2619467105846507,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000438,
+      "episode_id": 81000438,
+      "theta": 2.2619467105846507,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000439,
+      "episode_id": 81000439,
+      "theta": 2.2619467105846507,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000440,
+      "episode_id": 81000440,
+      "theta": 2.5132741228718345,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000441,
+      "episode_id": 81000441,
+      "theta": 2.5132741228718345,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000442,
+      "episode_id": 81000442,
+      "theta": 2.5132741228718345,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000443,
+      "episode_id": 81000443,
+      "theta": 2.5132741228718345,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000444,
+      "episode_id": 81000444,
+      "theta": 2.5132741228718345,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000445,
+      "episode_id": 81000445,
+      "theta": 2.5132741228718345,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000446,
+      "episode_id": 81000446,
+      "theta": 2.5132741228718345,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000447,
+      "episode_id": 81000447,
+      "theta": 2.5132741228718345,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000448,
+      "episode_id": 81000448,
+      "theta": 2.5132741228718345,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000449,
+      "episode_id": 81000449,
+      "theta": 2.5132741228718345,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000450,
+      "episode_id": 81000450,
+      "theta": 2.5132741228718345,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000451,
+      "episode_id": 81000451,
+      "theta": 2.5132741228718345,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000452,
+      "episode_id": 81000452,
+      "theta": 2.5132741228718345,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000453,
+      "episode_id": 81000453,
+      "theta": 2.5132741228718345,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000454,
+      "episode_id": 81000454,
+      "theta": 2.5132741228718345,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000455,
+      "episode_id": 81000455,
+      "theta": 2.5132741228718345,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000456,
+      "episode_id": 81000456,
+      "theta": 2.5132741228718345,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000457,
+      "episode_id": 81000457,
+      "theta": 2.5132741228718345,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000458,
+      "episode_id": 81000458,
+      "theta": 2.5132741228718345,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000459,
+      "episode_id": 81000459,
+      "theta": 2.5132741228718345,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000460,
+      "episode_id": 81000460,
+      "theta": 2.7646015351590183,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000461,
+      "episode_id": 81000461,
+      "theta": 2.7646015351590183,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000462,
+      "episode_id": 81000462,
+      "theta": 2.7646015351590183,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000463,
+      "episode_id": 81000463,
+      "theta": 2.7646015351590183,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000464,
+      "episode_id": 81000464,
+      "theta": 2.7646015351590183,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000465,
+      "episode_id": 81000465,
+      "theta": 2.7646015351590183,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000466,
+      "episode_id": 81000466,
+      "theta": 2.7646015351590183,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000467,
+      "episode_id": 81000467,
+      "theta": 2.7646015351590183,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000468,
+      "episode_id": 81000468,
+      "theta": 2.7646015351590183,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000469,
+      "episode_id": 81000469,
+      "theta": 2.7646015351590183,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000470,
+      "episode_id": 81000470,
+      "theta": 2.7646015351590183,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000471,
+      "episode_id": 81000471,
+      "theta": 2.7646015351590183,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000472,
+      "episode_id": 81000472,
+      "theta": 2.7646015351590183,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000473,
+      "episode_id": 81000473,
+      "theta": 2.7646015351590183,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000474,
+      "episode_id": 81000474,
+      "theta": 2.7646015351590183,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000475,
+      "episode_id": 81000475,
+      "theta": 2.7646015351590183,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000476,
+      "episode_id": 81000476,
+      "theta": 2.7646015351590183,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000477,
+      "episode_id": 81000477,
+      "theta": 2.7646015351590183,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000478,
+      "episode_id": 81000478,
+      "theta": 2.7646015351590183,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000479,
+      "episode_id": 81000479,
+      "theta": 2.7646015351590183,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000480,
+      "episode_id": 81000480,
+      "theta": 3.015928947446201,
+      "phi": -2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000481,
+      "episode_id": 81000481,
+      "theta": 3.015928947446201,
+      "phi": -2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000482,
+      "episode_id": 81000482,
+      "theta": 3.015928947446201,
+      "phi": -2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000483,
+      "episode_id": 81000483,
+      "theta": 3.015928947446201,
+      "phi": -2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000484,
+      "episode_id": 81000484,
+      "theta": 3.015928947446201,
+      "phi": -1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000485,
+      "episode_id": 81000485,
+      "theta": 3.015928947446201,
+      "phi": -1.4137166941154071,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000486,
+      "episode_id": 81000486,
+      "theta": 3.015928947446201,
+      "phi": -1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000487,
+      "episode_id": 81000487,
+      "theta": 3.015928947446201,
+      "phi": -0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000488,
+      "episode_id": 81000488,
+      "theta": 3.015928947446201,
+      "phi": -0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000489,
+      "episode_id": 81000489,
+      "theta": 3.015928947446201,
+      "phi": -0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000490,
+      "episode_id": 81000490,
+      "theta": 3.015928947446201,
+      "phi": 0.15707963267948966,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000491,
+      "episode_id": 81000491,
+      "theta": 3.015928947446201,
+      "phi": 0.47123889803846897,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000492,
+      "episode_id": 81000492,
+      "theta": 3.015928947446201,
+      "phi": 0.7853981633974483,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000493,
+      "episode_id": 81000493,
+      "theta": 3.015928947446201,
+      "phi": 1.0995574287564276,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000494,
+      "episode_id": 81000494,
+      "theta": 3.015928947446201,
+      "phi": 1.413716694115407,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000495,
+      "episode_id": 81000495,
+      "theta": 3.015928947446201,
+      "phi": 1.7278759594743862,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000496,
+      "episode_id": 81000496,
+      "theta": 3.015928947446201,
+      "phi": 2.0420352248333655,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000497,
+      "episode_id": 81000497,
+      "theta": 3.015928947446201,
+      "phi": 2.356194490192345,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000498,
+      "episode_id": 81000498,
+      "theta": 3.015928947446201,
+      "phi": 2.670353755551324,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81000499,
+      "episode_id": 81000499,
+      "theta": 3.015928947446201,
+      "phi": 2.9845130209103035,
+      "kind": "original"
+    },
+    "category": "original",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100000,
+      "episode_id": 81100000,
+      "theta": -3.0874135471917117,
+      "phi": -2.7952135696044804,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100001,
+      "episode_id": 81100001,
+      "theta": -2.9338959084011837,
+      "phi": 2.846431333270152,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100002,
+      "episode_id": 81100002,
+      "theta": -2.8505617794447593,
+      "phi": -2.9720711799086246,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100003,
+      "episode_id": 81100003,
+      "theta": -2.7118507149867703,
+      "phi": 1.078790882338545,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100004,
+      "episode_id": 81100004,
+      "theta": -2.5709659836522074,
+      "phi": 1.9230606997372641,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100005,
+      "episode_id": 81100005,
+      "theta": -2.4767094202544877,
+      "phi": -0.9548860070467917,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100006,
+      "episode_id": 81100006,
+      "theta": -2.3382012582244034,
+      "phi": 2.111770822488314,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100007,
+      "episode_id": 81100007,
+      "theta": -2.231427016863424,
+      "phi": 2.931717350019375,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100008,
+      "episode_id": 81100008,
+      "theta": -2.076625607352744,
+      "phi": 1.8652563232232255,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100009,
+      "episode_id": 81100009,
+      "theta": -1.9624828989297154,
+      "phi": 2.314097130062631,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100010,
+      "episode_id": 81100010,
+      "theta": -1.8532409891194994,
+      "phi": -0.4831364767180202,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100011,
+      "episode_id": 81100011,
+      "theta": -1.7262524504770222,
+      "phi": -0.8383311947296517,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100012,
+      "episode_id": 81100012,
+      "theta": -1.5413982997541127,
+      "phi": -1.4330126793688602,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100013,
+      "episode_id": 81100013,
+      "theta": -1.4747414494229507,
+      "phi": 2.7026321414957426,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100014,
+      "episode_id": 81100014,
+      "theta": -1.3410066798868647,
+      "phi": 0.20013963970137416,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100015,
+      "episode_id": 81100015,
+      "theta": -1.1963879952594674,
+      "phi": 0.9083117654722139,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100016,
+      "episode_id": 81100016,
+      "theta": -1.0811329813403274,
+      "phi": -0.05840027430925687,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100017,
+      "episode_id": 81100017,
+      "theta": -0.9110890396821989,
+      "phi": 0.7085444260200102,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100018,
+      "episode_id": 81100018,
+      "theta": -0.7852404747255628,
+      "phi": 0.6008697685703228,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100019,
+      "episode_id": 81100019,
+      "theta": -0.7140193760689115,
+      "phi": 2.6176887928885,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100020,
+      "episode_id": 81100020,
+      "theta": -0.5823452758623282,
+      "phi": -2.5657045824955076,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100021,
+      "episode_id": 81100021,
+      "theta": -0.4632956193152711,
+      "phi": 0.08671496035653492,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100022,
+      "episode_id": 81100022,
+      "theta": -0.35774225438540697,
+      "phi": -2.0989143374480914,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100023,
+      "episode_id": 81100023,
+      "theta": -0.1663002173255097,
+      "phi": -1.3342428713389638,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100024,
+      "episode_id": 81100024,
+      "theta": -0.03353797379784229,
+      "phi": 1.6900681467791303,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100025,
+      "episode_id": 81100025,
+      "theta": 0.02385751888363208,
+      "phi": -0.6745934447563391,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100026,
+      "episode_id": 81100026,
+      "theta": 0.22474850765144483,
+      "phi": -1.2144723133228614,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100027,
+      "episode_id": 81100027,
+      "theta": 0.35293035504177306,
+      "phi": -3.061304732869799,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100028,
+      "episode_id": 81100028,
+      "theta": 0.4697155847670764,
+      "phi": 2.203235866124997,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100029,
+      "episode_id": 81100029,
+      "theta": 0.5767101783446131,
+      "phi": -2.4842213454888435,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100030,
+      "episode_id": 81100030,
+      "theta": 0.6798497599645414,
+      "phi": -2.2240437112237514,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100031,
+      "episode_id": 81100031,
+      "theta": 0.8598845840392144,
+      "phi": 2.415704001353749,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100032,
+      "episode_id": 81100032,
+      "theta": 0.9514420948300213,
+      "phi": 3.0906443178940215,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100033,
+      "episode_id": 81100033,
+      "theta": 1.0997380455107715,
+      "phi": -2.314612374040731,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100034,
+      "episode_id": 81100034,
+      "theta": 1.1660976170838886,
+      "phi": 1.4131396429278231,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100035,
+      "episode_id": 81100035,
+      "theta": 1.3113607645127194,
+      "phi": -1.1074978050186113,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100036,
+      "episode_id": 81100036,
+      "theta": 1.4344264932615607,
+      "phi": -1.9767782087994745,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100037,
+      "episode_id": 81100037,
+      "theta": 1.5484731932850249,
+      "phi": -0.18806729070660877,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100038,
+      "episode_id": 81100038,
+      "theta": 1.7285031532479938,
+      "phi": -0.3239982163664603,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100039,
+      "episode_id": 81100039,
+      "theta": 1.7917540252110573,
+      "phi": 1.1943812395524622,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100040,
+      "episode_id": 81100040,
+      "theta": 1.9542317980386876,
+      "phi": -2.680489066167988,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100041,
+      "episode_id": 81100041,
+      "theta": 2.089910154081319,
+      "phi": 1.3294035104812698,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100042,
+      "episode_id": 81100042,
+      "theta": 2.2297969640087336,
+      "phi": 0.291713588448963,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100043,
+      "episode_id": 81100043,
+      "theta": 2.3585199050799766,
+      "phi": -1.656910911449541,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100044,
+      "episode_id": 81100044,
+      "theta": 2.432792749993472,
+      "phi": -1.7872615720717482,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100045,
+      "episode_id": 81100045,
+      "theta": 2.6040177520431103,
+      "phi": -1.6080156701551245,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100046,
+      "episode_id": 81100046,
+      "theta": 2.7362904153649747,
+      "phi": 1.6007506928438486,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100047,
+      "episode_id": 81100047,
+      "theta": 2.8693968071919898,
+      "phi": -0.5365173446509837,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100048,
+      "episode_id": 81100048,
+      "theta": 2.9212409721897457,
+      "phi": 0.4221184782295495,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81100049,
+      "episode_id": 81100049,
+      "theta": 3.047332899820262,
+      "phi": 0.7984376399293809,
+      "kind": "validation"
+    },
+    "category": "validation",
+    "recovery_prefix_required": false
+  },
+  {
+    "job": {
+      "seed": 81200003,
+      "episode_id": 81400030,
+      "theta": -2.834086031676555,
+      "phi": 1.498830805033256,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200004,
+      "episode_id": 81400040,
+      "theta": -2.7616683843187877,
+      "phi": -2.262137447736438,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200005,
+      "episode_id": 81400050,
+      "theta": -2.7052680440003694,
+      "phi": -2.3172234552751476,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200006,
+      "episode_id": 81400060,
+      "theta": -2.6137864586545976,
+      "phi": 1.023222154879683,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200007,
+      "episode_id": 81400070,
+      "theta": -2.497965333922255,
+      "phi": 1.1748426374358125,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200008,
+      "episode_id": 81400080,
+      "theta": -2.43962352581799,
+      "phi": 0.69388225556383,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200009,
+      "episode_id": 81400090,
+      "theta": -2.351930667492563,
+      "phi": 0.100882559640187,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200010,
+      "episode_id": 81400100,
+      "theta": -2.290819058644779,
+      "phi": -2.2060431571676946,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200012,
+      "episode_id": 81400120,
+      "theta": -2.118503001967239,
+      "phi": -0.9494824004810405,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200013,
+      "episode_id": 81400130,
+      "theta": -2.0039140107475912,
+      "phi": -0.159369603417709,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200014,
+      "episode_id": 81400140,
+      "theta": -1.9462421225628235,
+      "phi": 1.2496672630414016,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200015,
+      "episode_id": 81400150,
+      "theta": -1.8175838136864009,
+      "phi": -2.5929254239388815,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200017,
+      "episode_id": 81400170,
+      "theta": -1.6844973921021784,
+      "phi": 2.8745970530957647,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200018,
+      "episode_id": 81400180,
+      "theta": -1.604188481533538,
+      "phi": -2.99413314989066,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200019,
+      "episode_id": 81400190,
+      "theta": -1.5117454421403502,
+      "phi": 0.31490235841256675,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200020,
+      "episode_id": 81400200,
+      "theta": -1.443634949500267,
+      "phi": 2.2555269562745437,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200021,
+      "episode_id": 81400210,
+      "theta": -1.3313723725093454,
+      "phi": -0.36045317370391006,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200022,
+      "episode_id": 81400220,
+      "theta": -1.229851167048445,
+      "phi": -1.1058236262863548,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200023,
+      "episode_id": 81400230,
+      "theta": -1.1829631762478012,
+      "phi": 2.1907749924259505,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200024,
+      "episode_id": 81400240,
+      "theta": -1.0610121841721978,
+      "phi": -1.598798111139093,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200025,
+      "episode_id": 81400250,
+      "theta": -0.9988791070149952,
+      "phi": 2.518378654842085,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200026,
+      "episode_id": 81400260,
+      "theta": -0.8946342159513616,
+      "phi": -0.24846278573961111,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200027,
+      "episode_id": 81400270,
+      "theta": -0.8625416030544533,
+      "phi": -1.5294323391971598,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200028,
+      "episode_id": 81400280,
+      "theta": -0.7559115695106113,
+      "phi": -1.948910153024403,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200029,
+      "episode_id": 81400290,
+      "theta": -0.6953002071643928,
+      "phi": 3.035965594752204,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200030,
+      "episode_id": 81400300,
+      "theta": -0.5896421415379449,
+      "phi": -2.0316426771843545,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200031,
+      "episode_id": 81400310,
+      "theta": -0.4996812695342836,
+      "phi": 1.8504811622352095,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200032,
+      "episode_id": 81400320,
+      "theta": -0.4188211395158885,
+      "phi": -0.054595065150578215,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200034,
+      "episode_id": 81400340,
+      "theta": -0.22489447710367294,
+      "phi": -2.0655971230052073,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200035,
+      "episode_id": 81400350,
+      "theta": -0.1707365273510808,
+      "phi": 0.027989376591715853,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200037,
+      "episode_id": 81400370,
+      "theta": 0.029225662804318375,
+      "phi": -2.9112718774540194,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200038,
+      "episode_id": 81400380,
+      "theta": 0.10886984970142954,
+      "phi": -3.127910782870804,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200040,
+      "episode_id": 81400400,
+      "theta": 0.25148653690369294,
+      "phi": -1.2751444742746747,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200041,
+      "episode_id": 81400410,
+      "theta": 0.3076734562961132,
+      "phi": 2.7609820939859517,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200042,
+      "episode_id": 81400420,
+      "theta": 0.44696094319778146,
+      "phi": 0.14916141445098763,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200043,
+      "episode_id": 81400430,
+      "theta": 0.4950160190372368,
+      "phi": -2.4977799298638206,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200044,
+      "episode_id": 81400440,
+      "theta": 0.5581762343853947,
+      "phi": 0.2800312767339883,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200045,
+      "episode_id": 81400450,
+      "theta": 0.6902684158563646,
+      "phi": 0.9113057183945097,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200046,
+      "episode_id": 81400460,
+      "theta": 0.7796327744121601,
+      "phi": 1.9002391414473268,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200047,
+      "episode_id": 81400470,
+      "theta": 0.8259531668376985,
+      "phi": 1.074830385791314,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200048,
+      "episode_id": 81400480,
+      "theta": 0.9205529479080319,
+      "phi": -1.1546995075443216,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200049,
+      "episode_id": 81400490,
+      "theta": 1.0291923248618904,
+      "phi": 0.5639483503546767,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200050,
+      "episode_id": 81400500,
+      "theta": 1.076057206340928,
+      "phi": 2.568649574814522,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200051,
+      "episode_id": 81400510,
+      "theta": 1.190983996440056,
+      "phi": 0.4844158227107056,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200053,
+      "episode_id": 81400530,
+      "theta": 1.3126085380887007,
+      "phi": -1.3167389709884012,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200054,
+      "episode_id": 81400540,
+      "theta": 1.4433743585443013,
+      "phi": 0.7574034968857752,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200055,
+      "episode_id": 81400550,
+      "theta": 1.500026330301572,
+      "phi": 2.4222547241691865,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200056,
+      "episode_id": 81400560,
+      "theta": 1.5691632127960489,
+      "phi": -0.6015425237421348,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200057,
+      "episode_id": 81400570,
+      "theta": 1.6683069072187484,
+      "phi": 1.6866578399782206,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200058,
+      "episode_id": 81400580,
+      "theta": 1.778937061434645,
+      "phi": -1.8508086572484128,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200059,
+      "episode_id": 81400590,
+      "theta": 1.8305754444547313,
+      "phi": -0.6789955546504869,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200060,
+      "episode_id": 81400600,
+      "theta": 1.9332826406880246,
+      "phi": -2.4372650067970105,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200061,
+      "episode_id": 81400610,
+      "theta": 2.0143655196902657,
+      "phi": 2.6980151967752324,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200062,
+      "episode_id": 81400620,
+      "theta": 2.0972197236701833,
+      "phi": 0.44299819541394125,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200064,
+      "episode_id": 81400640,
+      "theta": 2.2553270807415604,
+      "phi": -0.43452225873240824,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200065,
+      "episode_id": 81400650,
+      "theta": 2.3334190665206487,
+      "phi": 2.0206351014055475,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200066,
+      "episode_id": 81400660,
+      "theta": 2.4324425546792003,
+      "phi": -1.4184003821360345,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200067,
+      "episode_id": 81400670,
+      "theta": 2.541142141309387,
+      "phi": -2.8740574016377556,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200069,
+      "episode_id": 81400690,
+      "theta": 2.66420482566871,
+      "phi": -1.7362439358593829,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200070,
+      "episode_id": 81400700,
+      "theta": 2.775456253906788,
+      "phi": -1.0098257135948256,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200071,
+      "episode_id": 81400710,
+      "theta": 2.856472726872009,
+      "phi": 1.7652006485851928,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200072,
+      "episode_id": 81400720,
+      "theta": 2.9292960363941836,
+      "phi": 1.367051416732349,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200073,
+      "episode_id": 81400730,
+      "theta": 3.0114071600409975,
+      "phi": -0.7512512396970217,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200074,
+      "episode_id": 81400740,
+      "theta": 3.1039753163031767,
+      "phi": 3.1054118884584474,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200003,
+      "episode_id": 81400031,
+      "theta": -2.834086031676555,
+      "phi": 1.498830805033256,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200004,
+      "episode_id": 81400041,
+      "theta": -2.7616683843187877,
+      "phi": -2.262137447736438,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200005,
+      "episode_id": 81400052,
+      "theta": -2.7052680440003694,
+      "phi": -2.3172234552751476,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200006,
+      "episode_id": 81400061,
+      "theta": -2.6137864586545976,
+      "phi": 1.023222154879683,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200007,
+      "episode_id": 81400071,
+      "theta": -2.497965333922255,
+      "phi": 1.1748426374358125,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200008,
+      "episode_id": 81400081,
+      "theta": -2.43962352581799,
+      "phi": 0.69388225556383,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200009,
+      "episode_id": 81400091,
+      "theta": -2.351930667492563,
+      "phi": 0.100882559640187,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200015,
+      "episode_id": 81400151,
+      "theta": -1.8175838136864009,
+      "phi": -2.5929254239388815,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200017,
+      "episode_id": 81400173,
+      "theta": -1.6844973921021784,
+      "phi": 2.8745970530957647,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200018,
+      "episode_id": 81400181,
+      "theta": -1.604188481533538,
+      "phi": -2.99413314989066,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200019,
+      "episode_id": 81400191,
+      "theta": -1.5117454421403502,
+      "phi": 0.31490235841256675,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200020,
+      "episode_id": 81400201,
+      "theta": -1.443634949500267,
+      "phi": 2.2555269562745437,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200021,
+      "episode_id": 81400211,
+      "theta": -1.3313723725093454,
+      "phi": -0.36045317370391006,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200022,
+      "episode_id": 81400223,
+      "theta": -1.229851167048445,
+      "phi": -1.1058236262863548,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200023,
+      "episode_id": 81400231,
+      "theta": -1.1829631762478012,
+      "phi": 2.1907749924259505,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200024,
+      "episode_id": 81400241,
+      "theta": -1.0610121841721978,
+      "phi": -1.598798111139093,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200025,
+      "episode_id": 81400251,
+      "theta": -0.9988791070149952,
+      "phi": 2.518378654842085,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200026,
+      "episode_id": 81400261,
+      "theta": -0.8946342159513616,
+      "phi": -0.24846278573961111,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200027,
+      "episode_id": 81400271,
+      "theta": -0.8625416030544533,
+      "phi": -1.5294323391971598,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200028,
+      "episode_id": 81400281,
+      "theta": -0.7559115695106113,
+      "phi": -1.948910153024403,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200030,
+      "episode_id": 81400303,
+      "theta": -0.5896421415379449,
+      "phi": -2.0316426771843545,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200031,
+      "episode_id": 81400311,
+      "theta": -0.4996812695342836,
+      "phi": 1.8504811622352095,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200034,
+      "episode_id": 81400341,
+      "theta": -0.22489447710367294,
+      "phi": -2.0655971230052073,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200037,
+      "episode_id": 81400371,
+      "theta": 0.029225662804318375,
+      "phi": -2.9112718774540194,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200038,
+      "episode_id": 81400381,
+      "theta": 0.10886984970142954,
+      "phi": -3.127910782870804,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200040,
+      "episode_id": 81400401,
+      "theta": 0.25148653690369294,
+      "phi": -1.2751444742746747,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200041,
+      "episode_id": 81400411,
+      "theta": 0.3076734562961132,
+      "phi": 2.7609820939859517,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200042,
+      "episode_id": 81400421,
+      "theta": 0.44696094319778146,
+      "phi": 0.14916141445098763,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200043,
+      "episode_id": 81400431,
+      "theta": 0.4950160190372368,
+      "phi": -2.4977799298638206,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200044,
+      "episode_id": 81400441,
+      "theta": 0.5581762343853947,
+      "phi": 0.2800312767339883,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200045,
+      "episode_id": 81400451,
+      "theta": 0.6902684158563646,
+      "phi": 0.9113057183945097,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200046,
+      "episode_id": 81400463,
+      "theta": 0.7796327744121601,
+      "phi": 1.9002391414473268,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200047,
+      "episode_id": 81400472,
+      "theta": 0.8259531668376985,
+      "phi": 1.074830385791314,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200048,
+      "episode_id": 81400481,
+      "theta": 0.9205529479080319,
+      "phi": -1.1546995075443216,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200049,
+      "episode_id": 81400493,
+      "theta": 1.0291923248618904,
+      "phi": 0.5639483503546767,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200050,
+      "episode_id": 81400501,
+      "theta": 1.076057206340928,
+      "phi": 2.568649574814522,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200053,
+      "episode_id": 81400531,
+      "theta": 1.3126085380887007,
+      "phi": -1.3167389709884012,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200054,
+      "episode_id": 81400541,
+      "theta": 1.4433743585443013,
+      "phi": 0.7574034968857752,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200055,
+      "episode_id": 81400551,
+      "theta": 1.500026330301572,
+      "phi": 2.4222547241691865,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200056,
+      "episode_id": 81400561,
+      "theta": 1.5691632127960489,
+      "phi": -0.6015425237421348,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200057,
+      "episode_id": 81400571,
+      "theta": 1.6683069072187484,
+      "phi": 1.6866578399782206,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200058,
+      "episode_id": 81400581,
+      "theta": 1.778937061434645,
+      "phi": -1.8508086572484128,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200060,
+      "episode_id": 81400601,
+      "theta": 1.9332826406880246,
+      "phi": -2.4372650067970105,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200062,
+      "episode_id": 81400621,
+      "theta": 2.0972197236701833,
+      "phi": 0.44299819541394125,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200064,
+      "episode_id": 81400641,
+      "theta": 2.2553270807415604,
+      "phi": -0.43452225873240824,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200065,
+      "episode_id": 81400651,
+      "theta": 2.3334190665206487,
+      "phi": 2.0206351014055475,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200066,
+      "episode_id": 81400661,
+      "theta": 2.4324425546792003,
+      "phi": -1.4184003821360345,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200067,
+      "episode_id": 81400671,
+      "theta": 2.541142141309387,
+      "phi": -2.8740574016377556,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200069,
+      "episode_id": 81400692,
+      "theta": 2.66420482566871,
+      "phi": -1.7362439358593829,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200070,
+      "episode_id": 81400703,
+      "theta": 2.775456253906788,
+      "phi": -1.0098257135948256,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200071,
+      "episode_id": 81400711,
+      "theta": 2.856472726872009,
+      "phi": 1.7652006485851928,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200072,
+      "episode_id": 81400721,
+      "theta": 2.9292960363941836,
+      "phi": 1.367051416732349,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200073,
+      "episode_id": 81400731,
+      "theta": 3.0114071600409975,
+      "phi": -0.7512512396970217,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200074,
+      "episode_id": 81400741,
+      "theta": 3.1039753163031767,
+      "phi": 3.1054118884584474,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200003,
+      "episode_id": 81400032,
+      "theta": -2.834086031676555,
+      "phi": 1.498830805033256,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200004,
+      "episode_id": 81400042,
+      "theta": -2.7616683843187877,
+      "phi": -2.262137447736438,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200005,
+      "episode_id": 81400053,
+      "theta": -2.7052680440003694,
+      "phi": -2.3172234552751476,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200006,
+      "episode_id": 81400062,
+      "theta": -2.6137864586545976,
+      "phi": 1.023222154879683,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200007,
+      "episode_id": 81400072,
+      "theta": -2.497965333922255,
+      "phi": 1.1748426374358125,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200008,
+      "episode_id": 81400082,
+      "theta": -2.43962352581799,
+      "phi": 0.69388225556383,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200009,
+      "episode_id": 81400092,
+      "theta": -2.351930667492563,
+      "phi": 0.100882559640187,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200020,
+      "episode_id": 81400202,
+      "theta": -1.443634949500267,
+      "phi": 2.2555269562745437,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200021,
+      "episode_id": 81400212,
+      "theta": -1.3313723725093454,
+      "phi": -0.36045317370391006,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200023,
+      "episode_id": 81400233,
+      "theta": -1.1829631762478012,
+      "phi": 2.1907749924259505,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200024,
+      "episode_id": 81400243,
+      "theta": -1.0610121841721978,
+      "phi": -1.598798111139093,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200025,
+      "episode_id": 81400252,
+      "theta": -0.9988791070149952,
+      "phi": 2.518378654842085,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200026,
+      "episode_id": 81400262,
+      "theta": -0.8946342159513616,
+      "phi": -0.24846278573961111,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200027,
+      "episode_id": 81400272,
+      "theta": -0.8625416030544533,
+      "phi": -1.5294323391971598,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200028,
+      "episode_id": 81400282,
+      "theta": -0.7559115695106113,
+      "phi": -1.948910153024403,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200031,
+      "episode_id": 81400312,
+      "theta": -0.4996812695342836,
+      "phi": 1.8504811622352095,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200034,
+      "episode_id": 81400342,
+      "theta": -0.22489447710367294,
+      "phi": -2.0655971230052073,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200038,
+      "episode_id": 81400382,
+      "theta": 0.10886984970142954,
+      "phi": -3.127910782870804,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200040,
+      "episode_id": 81400402,
+      "theta": 0.25148653690369294,
+      "phi": -1.2751444742746747,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200041,
+      "episode_id": 81400412,
+      "theta": 0.3076734562961132,
+      "phi": 2.7609820939859517,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200043,
+      "episode_id": 81400432,
+      "theta": 0.4950160190372368,
+      "phi": -2.4977799298638206,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200044,
+      "episode_id": 81400442,
+      "theta": 0.5581762343853947,
+      "phi": 0.2800312767339883,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200045,
+      "episode_id": 81400452,
+      "theta": 0.6902684158563646,
+      "phi": 0.9113057183945097,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200048,
+      "episode_id": 81400482,
+      "theta": 0.9205529479080319,
+      "phi": -1.1546995075443216,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200050,
+      "episode_id": 81400502,
+      "theta": 1.076057206340928,
+      "phi": 2.568649574814522,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200053,
+      "episode_id": 81400532,
+      "theta": 1.3126085380887007,
+      "phi": -1.3167389709884012,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200054,
+      "episode_id": 81400542,
+      "theta": 1.4433743585443013,
+      "phi": 0.7574034968857752,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200055,
+      "episode_id": 81400552,
+      "theta": 1.500026330301572,
+      "phi": 2.4222547241691865,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200056,
+      "episode_id": 81400562,
+      "theta": 1.5691632127960489,
+      "phi": -0.6015425237421348,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200058,
+      "episode_id": 81400583,
+      "theta": 1.778937061434645,
+      "phi": -1.8508086572484128,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200060,
+      "episode_id": 81400602,
+      "theta": 1.9332826406880246,
+      "phi": -2.4372650067970105,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200062,
+      "episode_id": 81400622,
+      "theta": 2.0972197236701833,
+      "phi": 0.44299819541394125,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200064,
+      "episode_id": 81400642,
+      "theta": 2.2553270807415604,
+      "phi": -0.43452225873240824,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200065,
+      "episode_id": 81400652,
+      "theta": 2.3334190665206487,
+      "phi": 2.0206351014055475,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200066,
+      "episode_id": 81400662,
+      "theta": 2.4324425546792003,
+      "phi": -1.4184003821360345,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200067,
+      "episode_id": 81400672,
+      "theta": 2.541142141309387,
+      "phi": -2.8740574016377556,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200071,
+      "episode_id": 81400712,
+      "theta": 2.856472726872009,
+      "phi": 1.7652006485851928,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200072,
+      "episode_id": 81400722,
+      "theta": 2.9292960363941836,
+      "phi": 1.367051416732349,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200073,
+      "episode_id": 81400732,
+      "theta": 3.0114071600409975,
+      "phi": -0.7512512396970217,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200074,
+      "episode_id": 81400742,
+      "theta": 3.1039753163031767,
+      "phi": 3.1054118884584474,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200003,
+      "episode_id": 81400033,
+      "theta": -2.834086031676555,
+      "phi": 1.498830805033256,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200004,
+      "episode_id": 81400043,
+      "theta": -2.7616683843187877,
+      "phi": -2.262137447736438,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200006,
+      "episode_id": 81400063,
+      "theta": -2.6137864586545976,
+      "phi": 1.023222154879683,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200009,
+      "episode_id": 81400093,
+      "theta": -2.351930667492563,
+      "phi": 0.100882559640187,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200020,
+      "episode_id": 81400203,
+      "theta": -1.443634949500267,
+      "phi": 2.2555269562745437,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200021,
+      "episode_id": 81400213,
+      "theta": -1.3313723725093454,
+      "phi": -0.36045317370391006,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200025,
+      "episode_id": 81400253,
+      "theta": -0.9988791070149952,
+      "phi": 2.518378654842085,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200027,
+      "episode_id": 81400273,
+      "theta": -0.8625416030544533,
+      "phi": -1.5294323391971598,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200028,
+      "episode_id": 81400283,
+      "theta": -0.7559115695106113,
+      "phi": -1.948910153024403,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200031,
+      "episode_id": 81400313,
+      "theta": -0.4996812695342836,
+      "phi": 1.8504811622352095,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200034,
+      "episode_id": 81400343,
+      "theta": -0.22489447710367294,
+      "phi": -2.0655971230052073,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200038,
+      "episode_id": 81400383,
+      "theta": 0.10886984970142954,
+      "phi": -3.127910782870804,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200040,
+      "episode_id": 81400403,
+      "theta": 0.25148653690369294,
+      "phi": -1.2751444742746747,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200041,
+      "episode_id": 81400413,
+      "theta": 0.3076734562961132,
+      "phi": 2.7609820939859517,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200043,
+      "episode_id": 81400433,
+      "theta": 0.4950160190372368,
+      "phi": -2.4977799298638206,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200044,
+      "episode_id": 81400443,
+      "theta": 0.5581762343853947,
+      "phi": 0.2800312767339883,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200045,
+      "episode_id": 81400453,
+      "theta": 0.6902684158563646,
+      "phi": 0.9113057183945097,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200050,
+      "episode_id": 81400503,
+      "theta": 1.076057206340928,
+      "phi": 2.568649574814522,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200053,
+      "episode_id": 81400533,
+      "theta": 1.3126085380887007,
+      "phi": -1.3167389709884012,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200054,
+      "episode_id": 81400543,
+      "theta": 1.4433743585443013,
+      "phi": 0.7574034968857752,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200055,
+      "episode_id": 81400553,
+      "theta": 1.500026330301572,
+      "phi": 2.4222547241691865,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200056,
+      "episode_id": 81400563,
+      "theta": 1.5691632127960489,
+      "phi": -0.6015425237421348,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200060,
+      "episode_id": 81400603,
+      "theta": 1.9332826406880246,
+      "phi": -2.4372650067970105,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200062,
+      "episode_id": 81400623,
+      "theta": 2.0972197236701833,
+      "phi": 0.44299819541394125,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200064,
+      "episode_id": 81400643,
+      "theta": 2.2553270807415604,
+      "phi": -0.43452225873240824,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200065,
+      "episode_id": 81400653,
+      "theta": 2.3334190665206487,
+      "phi": 2.0206351014055475,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200066,
+      "episode_id": 81400663,
+      "theta": 2.4324425546792003,
+      "phi": -1.4184003821360345,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200067,
+      "episode_id": 81400673,
+      "theta": 2.541142141309387,
+      "phi": -2.8740574016377556,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200071,
+      "episode_id": 81400713,
+      "theta": 2.856472726872009,
+      "phi": 1.7652006485851928,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200072,
+      "episode_id": 81400723,
+      "theta": 2.9292960363941836,
+      "phi": 1.367051416732349,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200073,
+      "episode_id": 81400733,
+      "theta": 3.0114071600409975,
+      "phi": -0.7512512396970217,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200074,
+      "episode_id": 81400743,
+      "theta": 3.1039753163031767,
+      "phi": 3.1054118884584474,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200005,
+      "episode_id": 81400051,
+      "theta": -2.7052680440003694,
+      "phi": -2.3172234552751476,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200010,
+      "episode_id": 81400101,
+      "theta": -2.290819058644779,
+      "phi": -2.2060431571676946,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200012,
+      "episode_id": 81400121,
+      "theta": -2.118503001967239,
+      "phi": -0.9494824004810405,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200015,
+      "episode_id": 81400152,
+      "theta": -1.8175838136864009,
+      "phi": -2.5929254239388815,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200017,
+      "episode_id": 81400171,
+      "theta": -1.6844973921021784,
+      "phi": 2.8745970530957647,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200018,
+      "episode_id": 81400182,
+      "theta": -1.604188481533538,
+      "phi": -2.99413314989066,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200022,
+      "episode_id": 81400221,
+      "theta": -1.229851167048445,
+      "phi": -1.1058236262863548,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200023,
+      "episode_id": 81400232,
+      "theta": -1.1829631762478012,
+      "phi": 2.1907749924259505,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200024,
+      "episode_id": 81400242,
+      "theta": -1.0610121841721978,
+      "phi": -1.598798111139093,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  },
+  {
+    "job": {
+      "seed": 81200026,
+      "episode_id": 81400263,
+      "theta": -0.8946342159513616,
+      "phi": -0.24846278573961111,
+      "kind": "recovery"
+    },
+    "category": "recovery",
+    "recovery_prefix_required": true
+  }
+]

@@ -1,0 +1,11 @@
+# Recorded environment; install torch/torchvision using the CUDA 12.8 wheel index separately.
+numpy==1.26.4
+scipy==1.17.1
+shapely==2.2.0
+mujoco==3.3.0
+robosuite==1.5.2
+h5py==3.16.0
+imageio==2.38.1
+imageio-ffmpeg==0.7.0
+Pillow==13.0.0
+# torch==2.7.0+cu128; torchvision==0.22.0+cu128; Python 3.11

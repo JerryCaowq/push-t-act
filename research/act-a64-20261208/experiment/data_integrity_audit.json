@@ -1,0 +1,501 @@
+{
+  "audit": "Read-only A64 data and evaluation integrity audit",
+  "training": {
+    "train_episodes": 700,
+    "val_episodes": 50,
+    "original": 500,
+    "recovery": 200,
+    "base_run_optimizer_updates": 35000,
+    "inherited_checkpoint_optimizer_updates": 34400,
+    "additional_optimizer_updates": 2000,
+    "lineage_updates_on_released_weights": 36400,
+    "parent_sha256": "96397e5f2b8ac1d7f3596cf2fe8246ea822a7241ddfeea1f505ad1874c41b9c0",
+    "weights_sha256": "7ad83f614285270e7ae9d0785b65b1d6a60f3d3ab6f7c4aab18897e0fd4b7a3e",
+    "batchnorm_update_counts": [
+      {
+        "layer": "cnn.1.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.4.0.bn1.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.4.0.bn2.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.4.1.bn1.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.4.1.bn2.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.5.0.bn1.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.5.0.bn2.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.5.0.downsample.1.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.5.1.bn1.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.5.1.bn2.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.6.0.bn1.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.6.0.bn2.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.6.0.downsample.1.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.6.1.bn1.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.6.1.bn2.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.7.0.bn1.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.7.0.bn2.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.7.0.downsample.1.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.7.1.bn1.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      },
+      {
+        "layer": "cnn.7.1.bn2.num_batches_tracked",
+        "parent": 34400,
+        "final": 36400,
+        "difference": 2000
+      }
+    ],
+    "optimizer_step_values": [
+      2000
+    ],
+    "checkpoint_matches_saved_training_state": true
+  },
+  "split": {
+    "train_val_episode_overlap": [],
+    "train_val_source_scene_overlap": [],
+    "fresh_train_val_or_source_seed_overlap": [],
+    "cross_split_duplicate_episode_payloads": [],
+    "exact_fresh_initial_pose_matches": [],
+    "within_train_duplicate_payloads": []
+  },
+  "normalization": {
+    "train_only_recomputed": true,
+    "maximum_absolute_error_by_statistic": {
+      "qpos_mean": 0.0,
+      "qpos_std": 0.0,
+      "action_mean": 0.0,
+      "action_std": 0.0
+    },
+    "unchanged_during_A_finetune": true
+  },
+  "actual_A_sampling": {
+    "replayed_optimizer_updates": 2000,
+    "sampled_states": 64000,
+    "unique_sampled_episodes": 700,
+    "maximum_episode_index": 699,
+    "new150_samples": 0,
+    "validation_samples_in_gradient_batches": 0,
+    "fresh_test_samples_in_gradient_batches": 0,
+    "saved_sampler_rng_reproduced_exactly": true,
+    "sample_sequence_sha256": "d0f202fc0e8c302ef12585b01294f3204059634e0bcece3d02df43232036f0d7",
+    "episode_count_min": 60,
+    "episode_count_max": 127,
+    "no_cross_episode_action_chunks": true
+  },
+  "observations": {
+    "proprioception_recomputed_from_only_robot_joint_and_gripper_observations": 750,
+    "cached_camera_frames_verified": 1400,
+    "policy_inputs": "Unannotated RGB from birdview/agentview and10D robot proprioception; no object pose, true IoU, expert actions or future images at inference.",
+    "true_iou_use": "Supervision target during training and external success judgment during evaluation; not policy input. Video text overlays are not passed to the CNN."
+  },
+  "timing": {
+    "fresh_plan_locked_utc": "2026-12-08T03:30:01Z",
+    "A_checkpoint_saved_utc": "2026-12-08T03:50:45Z",
+    "candidate_selection_locked_utc": "2026-12-08T04:04:43Z",
+    "earliest_fresh_rollout_utc": "2026-12-08T04:04:51Z",
+    "selection_hash_valid": true,
+    "candidates_locked_before_all_fresh_evaluations": true
+  },
+  "evaluation": {
+    "planned": 50,
+    "evaluated": 50,
+    "successes": 32,
+    "success_rate": 0.64,
+    "mean_final_iou": 0.7646476780979435,
+    "all_weights_matched": true,
+    "all_success_flags_recomputed": true,
+    "cases": [
+      {
+        "seed": 82120000,
+        "success": true,
+        "final_iou": 0.884942323672218,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120001,
+        "success": true,
+        "final_iou": 0.8844002920761298,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120002,
+        "success": true,
+        "final_iou": 0.9025985313223417,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120003,
+        "success": true,
+        "final_iou": 0.9204051131971422,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120004,
+        "success": false,
+        "final_iou": 0.6861984096868651,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120005,
+        "success": true,
+        "final_iou": 0.856129142893234,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120006,
+        "success": false,
+        "final_iou": 0.914405406542228,
+        "max_qualified_streak": 5
+      },
+      {
+        "seed": 82120007,
+        "success": true,
+        "final_iou": 0.8600615851196268,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120008,
+        "success": true,
+        "final_iou": 0.9923748440508253,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120009,
+        "success": false,
+        "final_iou": 0.8443905995206462,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120010,
+        "success": false,
+        "final_iou": 0.7419889292273595,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120011,
+        "success": true,
+        "final_iou": 0.8893789196385997,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120012,
+        "success": true,
+        "final_iou": 0.8582658861641992,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120013,
+        "success": true,
+        "final_iou": 0.8672935268126177,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120014,
+        "success": true,
+        "final_iou": 0.8514221312006596,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120015,
+        "success": true,
+        "final_iou": 0.873740346883877,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120016,
+        "success": true,
+        "final_iou": 0.8900046242588581,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120017,
+        "success": false,
+        "final_iou": 0.12087545817233812,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120018,
+        "success": true,
+        "final_iou": 0.9107574295313302,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120019,
+        "success": false,
+        "final_iou": 0.8469582999807684,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120020,
+        "success": false,
+        "final_iou": 0.5380304676051966,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120021,
+        "success": true,
+        "final_iou": 0.8875551023292139,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120022,
+        "success": true,
+        "final_iou": 0.8671474452605313,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120023,
+        "success": true,
+        "final_iou": 0.9076849314715084,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120024,
+        "success": false,
+        "final_iou": 0.33209039092716147,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120025,
+        "success": true,
+        "final_iou": 0.8670185425089173,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120026,
+        "success": true,
+        "final_iou": 0.9336782513544053,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120027,
+        "success": false,
+        "final_iou": 0.28824929503894947,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120028,
+        "success": false,
+        "final_iou": 0.6500731090256656,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120029,
+        "success": true,
+        "final_iou": 0.853798329846606,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120030,
+        "success": true,
+        "final_iou": 0.8576314808553341,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120031,
+        "success": false,
+        "final_iou": 0.1013795910299327,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120032,
+        "success": true,
+        "final_iou": 0.8969627959029951,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120033,
+        "success": true,
+        "final_iou": 0.8857201643214979,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120034,
+        "success": true,
+        "final_iou": 0.8725633688841604,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120035,
+        "success": true,
+        "final_iou": 0.8987092247341495,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120036,
+        "success": true,
+        "final_iou": 0.9238382035807443,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120037,
+        "success": true,
+        "final_iou": 0.8708925445168786,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120038,
+        "success": false,
+        "final_iou": 0.5768485543729486,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120039,
+        "success": true,
+        "final_iou": 0.8897992546992651,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120040,
+        "success": false,
+        "final_iou": 0.20810813182080548,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120041,
+        "success": false,
+        "final_iou": 0.8321495514266863,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120042,
+        "success": false,
+        "final_iou": 0.38681682906925763,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120043,
+        "success": false,
+        "final_iou": 0.7732719979076885,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120044,
+        "success": false,
+        "final_iou": 0.8499212006345885,
+        "max_qualified_streak": 0
+      },
+      {
+        "seed": 82120045,
+        "success": true,
+        "final_iou": 0.8681877098827245,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120046,
+        "success": true,
+        "final_iou": 0.8575109094720187,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120047,
+        "success": true,
+        "final_iou": 0.8828053425812823,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120048,
+        "success": true,
+        "final_iou": 0.8727976955034403,
+        "max_qualified_streak": 10
+      },
+      {
+        "seed": 82120049,
+        "success": false,
+        "final_iou": 0.204551688380756,
+        "max_qualified_streak": 0
+      }
+    ]
+  },
+  "conclusion": "No evidence of train/validation/test data leakage or test-driven parameter updates was found in the checked data, saved sampler state, normalization, model lineage and evaluation records.",
+  "qualification": "The user chose A for publication after comparing the fresh50 results of parent/A/B. Its64% is the observed result on this locked50-scene comparison set; later selecting the winner is model-selection bias, not training-data leakage, and is not an additional independent replication.",
+  "scope": "Assertions establish consistency of recorded artifacts and source code; they are not a mathematical guarantee against every possible unrecorded event."
+}

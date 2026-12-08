@@ -1,0 +1,13 @@
+{
+  "final_epoch": 100,
+  "final_optimizer_step": 35000,
+  "interval_validations": 350,
+  "validation_schedule_exact": true,
+  "initialized_from_scratch": true,
+  "best_epoch": 99,
+  "best_step": 34400,
+  "val_action_l1": 0.24327519611194878,
+  "val_iou_mae": 0.015701799280941488,
+  "model_sha256": "96397e5f2b8ac1d7f3596cf2fe8246ea822a7241ddfeea1f505ad1874c41b9c0",
+  "checkpoint": "/inspire/l20d-hdd/project/sais-vaccine/public/caoweiqi/ml_project/push_t_expert_planner-feature-unified-letter-expert/results/act_ready700_20261208/checkpoint/best.pt"
+}

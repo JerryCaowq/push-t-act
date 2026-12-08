@@ -1,0 +1,14 @@
+{
+  "parent_ready700_best.pt": {
+    "bytes": 85861341,
+    "sha256": "96397e5f2b8ac1d7f3596cf2fe8246ea822a7241ddfeea1f505ad1874c41b9c0"
+  },
+  "policy_A_2000.pt": {
+    "bytes": 85877323,
+    "sha256": "7ad83f614285270e7ae9d0785b65b1d6a60f3d3ab6f7c4aab18897e0fd4b7a3e"
+  },
+  "A_fresh50_videos.zip": {
+    "bytes": 66545260,
+    "sha256": "bbd09a10ba7add2873593768b1679baadc26a793e8d50ee77af28fe7eec6db21"
+  }
+}

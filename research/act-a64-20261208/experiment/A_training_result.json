@@ -1,0 +1,42 @@
+{
+  "branch": "A",
+  "optimizer_updates": 2000,
+  "learning_rate": 1e-05,
+  "train_episodes": 700,
+  "validation_episodes": 50,
+  "sampling_counts": {
+    "background": 64000,
+    "repair": 0,
+    "protection": 0,
+    "event": 0
+  },
+  "frozen_normalization": true,
+  "initial_weights_exact_parent": true,
+  "validation_intervals": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900,
+    1000,
+    1100,
+    1200,
+    1300,
+    1400,
+    1500,
+    1600,
+    1700,
+    1800,
+    1900,
+    2000
+  ],
+  "parent_sha256": "96397e5f2b8ac1d7f3596cf2fe8246ea822a7241ddfeea1f505ad1874c41b9c0",
+  "checkpoint_sha256": {
+    "1000": "ab37dcd3ef8a0474b5aab01eee2e75fe9c81999a1840cc6097658fd52fcad0c3",
+    "2000": "7ad83f614285270e7ae9d0785b65b1d6a60f3d3ab6f7c4aab18897e0fd4b7a3e"
+  }
+}

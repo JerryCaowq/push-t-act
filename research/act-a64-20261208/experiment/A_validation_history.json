@@ -1,0 +1,191 @@
+[
+  {
+    "step": 0,
+    "kind": "initial_baseline",
+    "branch": "A",
+    "val_prior_l1": 0.24327519611194878,
+    "val_iou_mae": 0.015701799280941488,
+    "val_iou_rmse": 0.02132726991220068,
+    "selection_score": 0.24373004855385663
+  },
+  {
+    "step": 100,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.23494880135223473,
+    "val_iou_mae": 0.013844866342842578,
+    "val_iou_rmse": 0.018808903625991757,
+    "selection_score": 0.23530257620784656
+  },
+  {
+    "step": 200,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.23356314934387323,
+    "val_iou_mae": 0.013484722003340721,
+    "val_iou_rmse": 0.01839795452614587,
+    "selection_score": 0.23390163407461936
+  },
+  {
+    "step": 300,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.23250620625100551,
+    "val_iou_mae": 0.013435437642037869,
+    "val_iou_rmse": 0.018410943754410478,
+    "selection_score": 0.23284516910093359
+  },
+  {
+    "step": 400,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22702837302569764,
+    "val_iou_mae": 0.013464691378176212,
+    "val_iou_rmse": 0.018470844794896628,
+    "selection_score": 0.22736954513313481
+  },
+  {
+    "step": 500,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22735042291279267,
+    "val_iou_mae": 0.013405500389635562,
+    "val_iou_rmse": 0.01839777768404972,
+    "selection_score": 0.2276889011365044
+  },
+  {
+    "step": 600,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22610614463498835,
+    "val_iou_mae": 0.013561353869736194,
+    "val_iou_rmse": 0.01857765639520615,
+    "selection_score": 0.2264512739521267
+  },
+  {
+    "step": 700,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22509797275937451,
+    "val_iou_mae": 0.013561297804117203,
+    "val_iou_rmse": 0.01858921249762571,
+    "selection_score": 0.2254435315806564
+  },
+  {
+    "step": 800,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22641517333555056,
+    "val_iou_mae": 0.013331450298428535,
+    "val_iou_rmse": 0.01843581146705474,
+    "selection_score": 0.22675505247999933
+  },
+  {
+    "step": 900,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22562188666216013,
+    "val_iou_mae": 0.013348829187452792,
+    "val_iou_rmse": 0.018362659207521607,
+    "selection_score": 0.2259590739153317
+  },
+  {
+    "step": 1000,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22473519090179342,
+    "val_iou_mae": 0.013409994542598724,
+    "val_iou_rmse": 0.018463971639220107,
+    "selection_score": 0.22507610915048734
+  },
+  {
+    "step": 1100,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22268759995667484,
+    "val_iou_mae": 0.013368891999125481,
+    "val_iou_rmse": 0.018405831118380865,
+    "selection_score": 0.2230263745758332
+  },
+  {
+    "step": 1200,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22235699426855143,
+    "val_iou_mae": 0.013256333358585835,
+    "val_iou_rmse": 0.018247353344802854,
+    "selection_score": 0.22268996017264153
+  },
+  {
+    "step": 1300,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22260380352886924,
+    "val_iou_mae": 0.013090135939419269,
+    "val_iou_rmse": 0.01804618381865715,
+    "selection_score": 0.222929468279286
+  },
+  {
+    "step": 1400,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22328817946350818,
+    "val_iou_mae": 0.013317159749567509,
+    "val_iou_rmse": 0.018456562188599018,
+    "selection_score": 0.2236288241513298
+  },
+  {
+    "step": 1500,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22419561047005485,
+    "val_iou_mae": 0.013099514059722423,
+    "val_iou_rmse": 0.018125469448902132,
+    "selection_score": 0.22452414311279792
+  },
+  {
+    "step": 1600,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22279641112970677,
+    "val_iou_mae": 0.012927958462387323,
+    "val_iou_rmse": 0.017887590743292013,
+    "selection_score": 0.22311637703230627
+  },
+  {
+    "step": 1700,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22417561465919572,
+    "val_iou_mae": 0.013036814145743847,
+    "val_iou_rmse": 0.018206924493266864,
+    "selection_score": 0.22450710675869925
+  },
+  {
+    "step": 1800,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22387063983627872,
+    "val_iou_mae": 0.013149567656219005,
+    "val_iou_rmse": 0.018222815737404575,
+    "selection_score": 0.22420271084967813
+  },
+  {
+    "step": 1900,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22423137831299178,
+    "val_iou_mae": 0.013062087297439575,
+    "val_iou_rmse": 0.01836334550025862,
+    "selection_score": 0.22456859077095365
+  },
+  {
+    "step": 2000,
+    "kind": "interval",
+    "branch": "A",
+    "val_prior_l1": 0.22455129575813934,
+    "val_iou_mae": 0.012856911718845367,
+    "val_iou_rmse": 0.017938943680404194,
+    "selection_score": 0.22487310145850806
+  }
+]
