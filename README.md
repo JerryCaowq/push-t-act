@@ -6,7 +6,7 @@
 - 训练：基础训练100轮；继承第34,400个优化步权重后继续训练2,000步。不是总计2,100步。
 - 测试：预先固定的新50场，32/50成功，平均最终IoU 0.764648。
 - [逐回合结果](research/act-a64-20261208/experiment/fresh50_results.csv) · [数据泄露审计](research/act-a64-20261208/experiment/data_integrity_audit.json) · [采集、训练与推理代码](research/act-a64-20261208/code)
-- 原始大规模图像数据未随代码上传。权重的SHA256、字节数及分发状态见该版本说明；本代码提交本身不包含模型二进制。
+- [模型权重](https://github.com/JerryCaowq/push-t-act/releases/download/act-a64-20261208/policy_A_2000.pt) · [代码与报告 ZIP](https://github.com/JerryCaowq/push-t-act/releases/download/act-a64-20261208/act_A64_code_and_reports.zip) · [全部50场视频](https://github.com/JerryCaowq/push-t-act/releases/download/act-a64-20261208/A_fresh50_videos.zip) · [校验值](https://github.com/JerryCaowq/push-t-act/releases/download/act-a64-20261208/SHA256SUMS)。原始大规模图像训练数据未上传；二进制文件通过 [Release](https://github.com/JerryCaowq/push-t-act/releases/tag/act-a64-20261208) 分发。
 - 这50场用于父模型/A/B对照，A在看到结果后被选为发布版本；64%不是选定A之后的额外独立复测成绩。未发现已检查记录中的训练/验证/测试数据混用。
 
 此前764条版本的文件继续保留，说明如下。

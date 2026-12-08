@@ -25,7 +25,17 @@
 - 文件：`policy_A_2000.pt`，85,877,323 字节。
 - SHA256：`7ad83f614285270e7ae9d0785b65b1d6a60f3d3ab6f7c4aab18897e0fd4b7a3e`。
 - 父权重 SHA256：`96397e5f2b8ac1d7f3596cf2fe8246ea822a7241ddfeea1f505ad1874c41b9c0`。
-- 仓库中的 `experiment/model_config.json` 保存实际网络配置和训练集归一化统计。大文件权重通过单独资产分发，是否已上传以仓库 Releases 列表为准；不要把本代码提交当作已包含权重。
+- 仓库中的 `experiment/model_config.json` 保存实际网络配置和训练集归一化统计。已通过 [act-a64-20261208 Release](https://github.com/JerryCaowq/push-t-act/releases/tag/act-a64-20261208) 分发，GitHub服务端SHA256和文件大小均与本地清单一致。
+
+| 文件 | 下载 |
+| --- | --- |
+| A组权重 | [policy_A_2000.pt](https://github.com/JerryCaowq/push-t-act/releases/download/act-a64-20261208/policy_A_2000.pt) |
+| 续训起点权重 | [parent_ready700_best.pt](https://github.com/JerryCaowq/push-t-act/releases/download/act-a64-20261208/parent_ready700_best.pt) |
+| 代码、配置与报告 | [act_A64_code_and_reports.zip](https://github.com/JerryCaowq/push-t-act/releases/download/act-a64-20261208/act_A64_code_and_reports.zip) |
+| 全部50场视频及离线浏览页 | [A_fresh50_videos.zip](https://github.com/JerryCaowq/push-t-act/releases/download/act-a64-20261208/A_fresh50_videos.zip) |
+| SHA256校验值 | [SHA256SUMS](https://github.com/JerryCaowq/push-t-act/releases/download/act-a64-20261208/SHA256SUMS) |
+
+视频包解压后打开 `index.html`。代码报告包对应源快照提交 c50fa77ce24aba25b818f8bb6668ee772aa41ee0；后续仓库文档添加了本下载链接。服务端上传检查记录见 [upload_verification.json](experiment/upload_verification.json)。
 
 ## 50 回合闭环测试
 

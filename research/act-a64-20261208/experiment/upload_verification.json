@@ -1,0 +1,40 @@
+{
+  "repository": "JerryCaowq/push-t-act",
+  "release_id": 473270526,
+  "tag": "act-a64-20261208",
+  "draft": false,
+  "url": "https://github.com/JerryCaowq/push-t-act/releases/tag/act-a64-20261208",
+  "server_sha256_and_size_verified": true,
+  "assets": [
+    {
+      "name": "act_A64_code_and_reports.zip",
+      "bytes": 252578,
+      "sha256": "647ef22d267cfcee85a091621acb0fdfb97778db10f0886b951741d2cc6c3e4c",
+      "browser_download_url": "https://github.com/JerryCaowq/push-t-act/releases/download/act-a64-20261208/act_A64_code_and_reports.zip"
+    },
+    {
+      "name": "parent_ready700_best.pt",
+      "bytes": 85861341,
+      "sha256": "96397e5f2b8ac1d7f3596cf2fe8246ea822a7241ddfeea1f505ad1874c41b9c0",
+      "browser_download_url": "https://github.com/JerryCaowq/push-t-act/releases/download/act-a64-20261208/parent_ready700_best.pt"
+    },
+    {
+      "name": "policy_A_2000.pt",
+      "bytes": 85877323,
+      "sha256": "7ad83f614285270e7ae9d0785b65b1d6a60f3d3ab6f7c4aab18897e0fd4b7a3e",
+      "browser_download_url": "https://github.com/JerryCaowq/push-t-act/releases/download/act-a64-20261208/policy_A_2000.pt"
+    },
+    {
+      "name": "A_fresh50_videos.zip",
+      "bytes": 66545260,
+      "sha256": "bbd09a10ba7add2873593768b1679baadc26a793e8d50ee77af28fe7eec6db21",
+      "browser_download_url": "https://github.com/JerryCaowq/push-t-act/releases/download/act-a64-20261208/A_fresh50_videos.zip"
+    },
+    {
+      "name": "SHA256SUMS",
+      "bytes": 355,
+      "sha256": "818f38b9a570c72e813098af315038d80664cb85b3c22fe09714dd8877f5c45c",
+      "browser_download_url": "https://github.com/JerryCaowq/push-t-act/releases/download/act-a64-20261208/SHA256SUMS"
+    }
+  ]
+}
